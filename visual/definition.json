@@ -1,0 +1,28 @@
+{
+  "id": "com.clodhub.round-history",
+  "name": "Round history",
+  "kind": "component",
+  "status": "example",
+  "package": "pkg:clod/com.clodhub/round-history",
+  "version": "0.12.0",
+  "ports": [
+    {
+      "id": "round-history",
+      "name": "Round history",
+      "direction": "output",
+      "kind": "interface",
+      "type": "com.clodhub/round-history",
+      "version": "1.0.0"
+    }
+  ],
+  "settings": [
+    {
+      "id": "maxRounds",
+      "name": "Maxrounds",
+      "type": "number",
+      "required": false,
+      "secret": false,
+      "default": 50
+    }
+  ]
+}
